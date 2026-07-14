@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresa Visionária - Contato</title>
+    <style>
+        /* Estilos Gerais (Idênticos para as 3 páginas) */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
+        header { background-color: #1a252f; color: white; padding: 20px; text-align: center; }
+        main { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; min-height: 300px; }
+        footer { background-color: #1a252f; color: white; text-align: center; padding: 15px; margin-top: 40px; font-size: 14px; }
+        .menu { margin-top: 15px; }
+        .link-nav { color: white; text-decoration: none; padding: 10px 20px; margin: 0 5px; background-color: #34495e; border-radius: 4px; display: inline-block; transition: background 0.3s; }
+        .link-nav:hover { background-color: #1abc9c; }
+        .titulo { font-size: 24px; font-weight: bold; margin-bottom: 15px; color: #1a252f; }
+        .texto { font-size: 16px; line-height: 1.6; margin-bottom: 10px; }
+
+        /* Estilos específicos do formulário de contato */
+        .campo-formulario { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        .input-texto { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        .btn-enviar { background-color: #1abc9c; color: white; border: none; padding: 12px 20px; cursor: pointer; border-radius: 4px; font-weight: bold; }
+        .btn-enviar:hover { background-color: #16a085; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="titulo">Empresa Visionária</div>
+        <div class="menu">
+            <a href="index.html" class="link-nav">Início</a>
+            <a href="sobre.html" class="link-nav">Sobre</a>
+            <a href="contato.html" class="link-nav">Contato</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="titulo">Contato</div>
+        <div class="texto">Tem alguma dúvida ou proposta? Envie uma mensagem para a nossa equipe através do formulário abaixo:</div>
+        
+        <div class="campo-formulario">
+            <label>Seu Nome:</label>
+            <input type="text" class="input-texto" placeholder="Digite seu nome completo">
+        </div>
+
+        <div class="campo-formulario">
+            <label>Seu E-mail:</label>
+            <input type="email" class="input-texto" placeholder="seu.email@exemplo.com">
+        </div>
+
+        <div class="campo-formulario">
+            <label>Mensagem:</label>
+            <input type="text" class="input-texto" placeholder="Como podemos ajudar você?">
+        </div>
+
+        <input type="submit" class="btn-enviar" value="Enviar Mensagem">
+    </main>
+
+    <footer>
+        <div class="texto">© 2026 Empresa Visionária. Todos os direitos reservados.</div>
+    </footer>
+
+</body>
+</html>
